@@ -1,0 +1,7 @@
+com\udemy\test\SeleniumE2E\Tests\Standalone2.class
+com\udemy\test\SeleniumE2E\TestComponents\Basetest.class
+com\udemy\test\SeleniumE2E\Tests\Standalone.class
+com\udemy\test\SeleniumE2E\TestComponents\Basetest$1.class
+com\udemy\test\SeleniumE2E\TestComponents\Retry.class
+com\udemy\test\SeleniumE2E\TestComponents\testNgListeners.class
+com\udemy\test\SeleniumE2E\Tests\ErrorValidations.class

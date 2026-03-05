@@ -1,0 +1,8 @@
+com\udemy\test\E2E\PageObjects\ProductCatalogue.class
+com\udemy\test\E2E\PageObjects\LoginPage.class
+com\udemy\test\E2E\PageObjects\confirmationPage.class
+com\udemy\test\E2E\PageObjects\CartPage.class
+com\udemy\test\E2E\PageObjects\OrdersHeaderPage.class
+com\udemy\test\SeleniumE2E\Resources\ExtentReporterNG.class
+com\udemy\test\E2E\AbstractComponents\AbstractComponent.class
+com\udemy\test\E2E\PageObjects\placeOrderPage.class

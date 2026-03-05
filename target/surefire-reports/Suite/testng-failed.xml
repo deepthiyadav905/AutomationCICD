@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite parallel="tests" name="Failed suite [Suite]" guice-stage="DEVELOPMENT" verbose="0">
+  <listeners>
+    <listener class-name="com.udemy.test.SeleniumE2E.TestComponents.testNgListeners"/>
+  </listeners>
+  <test thread-count="5" parallel="tests" name="Standalone2(failed)" verbose="0">
+    <classes>
+      <class name="com.udemy.test.SeleniumE2E.Tests.Standalone2">
+        <methods>
+          <include name="launchapplication"/>
+          <include name="orderHistoryTest"/>
+          <include name="submitOrderTest" invocation-numbers="0 1"/>
+          <include name="tearDown"/>
+        </methods>
+      </class> <!-- com.udemy.test.SeleniumE2E.Tests.Standalone2 -->
+    </classes>
+  </test> <!-- Standalone2(failed) -->
+  <test thread-count="5" parallel="tests" name="ErrorValidations(failed)" verbose="0">
+    <classes>
+      <class name="com.udemy.test.SeleniumE2E.Tests.ErrorValidations">
+        <methods>
+          <include name="launchapplication"/>
+          <include name="tearDown"/>
+          <include name="submitOrderTest"/>
+        </methods>
+      </class> <!-- com.udemy.test.SeleniumE2E.Tests.ErrorValidations -->
+    </classes>
+  </test> <!-- ErrorValidations(failed) -->
+</suite> <!-- Failed suite [Suite] -->
